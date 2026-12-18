@@ -1,0 +1,20 @@
+{
+  "name": "freetrade-traceability-blockchain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "自贸港跨境商品溯源系统 - 三节点自研联盟链",
+  "main": "index.js",
+  "scripts": {
+    "node:gongyingshang": "node ./index.js --juese gongyingshang --p2p 2727 --api 3001 --peers 127.0.0.1:2728,127.0.0.1:2729",
+    "node:wuliu": "node ./index.js --juese wuliu --p2p 2728 --api 3002 --peers 127.0.0.1:2727,127.0.0.1:2729",
+    "node:haiguan": "node ./index.js --juese haiguan --p2p 2729 --api 3003 --peers 127.0.0.1:2727,127.0.0.1:2728",
+    "shuru": "node ./shuruShanglian.js",
+    "test": "node ./test-p2p.js"
+  },
+  "author": "Cyz2412507057",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

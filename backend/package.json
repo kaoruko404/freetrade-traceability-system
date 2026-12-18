@@ -1,0 +1,18 @@
+{
+  "name": "freetrade-traceability-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "自贸港跨境商品溯源系统业务后端",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "author": "Cyz2412507057",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^2.0.0"
+  }
+}

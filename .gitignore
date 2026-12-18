@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+
+# 运行时账本、密钥和业务数据不上传
+blockchain/data/
+blockchain/keys/
+backend/data/
+backend/keys/
+backend/uploads/
+
+# 本地验收文件
+.verify/
